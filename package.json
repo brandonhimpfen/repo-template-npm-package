@@ -1,0 +1,38 @@
+{
+  "name": "@example/string-case-tools",
+  "version": "1.0.0",
+  "description": "Small utilities for converting strings between common naming conventions.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "src"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "lint:check": "node scripts/check-readme.js"
+  },
+  "keywords": [
+    "string",
+    "case",
+    "camelcase",
+    "kebab-case",
+    "snake_case",
+    "utility"
+  ],
+  "author": "Brandon Himpfen",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/brandonhimpfen/repo-template-npm-package.git"
+  },
+  "bugs": {
+    "url": "https://github.com/brandonhimpfen/repo-template-npm-package/issues"
+  },
+  "homepage": "https://github.com/brandonhimpfen/repo-template-npm-package#readme",
+  "engines": {
+    "node": ">=18"
+  }
+}
